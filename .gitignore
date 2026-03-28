@@ -30,7 +30,6 @@ env/
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
 
 # Throwaway scripts
 explore.py
