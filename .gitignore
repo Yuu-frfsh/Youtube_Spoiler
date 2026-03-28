@@ -1,0 +1,36 @@
+# Environment — never commit API keys
+.env
+cookies.txt
+
+# Generated data and model artifacts
+data/
+models/
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local memory
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Throwaway scripts
+explore.py
